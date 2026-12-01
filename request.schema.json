@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "stock_mm": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 100000
+    },
+    "kerf_mm": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "pieces": {
+      "minItems": 1,
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "mm": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 100000
+          }
+        },
+        "required": [
+          "id",
+          "mm"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "stock_mm",
+    "kerf_mm",
+    "pieces"
+  ],
+  "additionalProperties": false
+}

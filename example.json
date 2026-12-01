@@ -1,0 +1,39 @@
+{
+  "request": {
+    "stock_mm": 1000,
+    "kerf_mm": 3,
+    "pieces": [
+      {
+        "id": "top",
+        "mm": 600
+      },
+      {
+        "id": "side",
+        "mm": 397
+      },
+      {
+        "id": "leg",
+        "mm": 396
+      }
+    ]
+  },
+  "result": {
+    "stocks": [
+      {
+        "pieces": [
+          "top",
+          "side"
+        ],
+        "offcut_mm": 0
+      },
+      {
+        "pieces": [
+          "leg"
+        ],
+        "offcut_mm": 604
+      }
+    ],
+    "unplaced": [],
+    "method": "first-fit-decreasing"
+  }
+}
